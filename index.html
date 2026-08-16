@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixflow.id - Luxury Creative & Production Agency</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        glass: {
+                            light: 'rgba(255, 255, 255, 0.75)',
+                            border: 'rgba(255, 255, 255, 0.4)',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        body { 
+            font-family: 'Plus Jakarta+Sans', sans-serif; 
+            background: linear-gradient(135deg, #f0f4ff 0%, #fdf4ff 50%, #f0fdf4 100%);
+            background-attachment: fixed;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.65);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.5);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            background: rgba(255, 255, 255, 0.85);
+            transform: translateY(-4px);
+            box-shadow: 0 25px 50px rgba(37, 99, 235, 0.08);
+            border-color: rgba(37, 99, 235, 0.3);
+        }
+    </style>
+</head>
+<body class="text-slate-900 font-sans antialiased selection:bg-blue-600 selection:text-white">
+
+    <!-- Header / Glassmorphism Navbar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-panel border-b border-white/40">
+        <div class="max-w-7xl mx-auto px-6 sm:px-10 h-24 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <span class="text-2xl font-extrabold tracking-tight text-slate-900">MIX<span class="text-blue-600">FLOW</span>.ID</span>
+            </div>
+            
+            <nav class="hidden lg:flex items-center space-x-10 text-sm font-medium text-slate-600">
+                <a href="#home" class="hover:text-blue-600 transition">Beranda</a>
+                <a href="#about-us" class="hover:text-blue-600 transition font-semibold text-blue-600">Tentang Kami</a>
+                <a href="#consultation" class="hover:text-blue-600 transition">Konsultasi Chat</a>
+                <a href="#services" class="hover:text-blue-600 transition">Pricelist Eksklusif</a>
+                <a href="#monthly-package" class="hover:text-blue-600 transition">Paket Bulanan</a>
+                <a href="#calculator" class="hover:text-blue-600 transition">Kalkulator Harga</a>
+                <a href="https://www.behance.net/mixflowid" target="_blank" class="hover:text-blue-600 transition flex items-center gap-1.5"><i class="fa-brands fa-behance"></i> Lihat Karya</a>
+                <a href="#about" class="hover:text-blue-600 transition">Tentang Kreator</a>
+            </nav>
+
+            <div class="hidden md:flex items-center space-x-4">
+                <a href="https://wa.me/6282220167751" target="_blank" class="bg-slate-900 hover:bg-blue-600 text-white px-7 py-3 rounded-full font-semibold text-sm transition shadow-lg shadow-slate-900/10 flex items-center gap-2.5">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> <span>0822-2016-7751</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="lg:hidden text-2xl text-slate-800 focus:outline-none">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden glass-panel border-b border-white/40 px-6 py-6 space-y-4 shadow-xl">
+            <a href="#home" class="block text-slate-800 hover:text-blue-600 transition font-medium">Beranda</a>
+            <a href="#about-us" class="block text-blue-600 transition font-semibold">Tentang Kami</a>
+            <a href="#consultation" class="block text-slate-800 hover:text-blue-600 transition font-medium">Konsultasi Chat</a>
+            <a href="#services" class="block text-slate-800 hover:text-blue-600 transition font-medium">Pricelist Eksklusif</a>
+            <a href="#monthly-package" class="block text-slate-800 hover:text-blue-600 transition font-medium">Paket Utama Bulanan</a>
+            <a href="#calculator" class="block text-slate-800 hover:text-blue-600 transition font-medium">Kalkulator Harga Proyek</a>
+            <a href="https://www.behance.net/mixflowid" target="_blank" class="block text-slate-800 hover:text-blue-600 transition font-medium"><i class="fa-brands fa-behance mr-2"></i> Lihat Karya</a>
+            <a href="#about" class="block text-slate-800 hover:text-blue-600 transition font-medium">Tentang Kreator</a>
+            <div class="pt-2">
+                <a href="https://wa.me/6282220167751" target="_blank" class="block text-center bg-blue-600 text-white py-3.5 rounded-full font-semibold shadow-lg shadow-blue-600/20">WhatsApp Kami</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Glassmorphism -->
+    <section id="home" class="pt-48 pb-28 md:pt-60 md:pb-36 relative overflow-hidden text-center">
+        <div class="absolute -top-40 -left-40 w-96 h-96 bg-blue-400/20 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute top-1/2 -right-40 w-96 h-96 bg-purple-400/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-5xl mx-auto px-6 sm:px-8 relative z-10">
+            <span class="inline-flex items-center gap-2 py-1.5 px-5 rounded-full text-xs font-bold bg-white/80 backdrop-blur-md text-blue-600 border border-white mb-8 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span> CREATIVE & PRODUCTION HOUSE
+            </span>
+            
+            <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-slate-900 leading-[1.15]">
+                Elevating brands through <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600">timeless visual mastery.</span>
+            </h1>
+            
+            <p class="mt-8 text-lg sm:text-xl text-slate-600 max-w-2xl mx-auto font-normal leading-relaxed">
+                Menghadirkan standar produksi sinematik, desain identitas korporat, video profil perusahaan, dan strategi konten digital mewah untuk mengukuhkan prestise bisnis Anda.
+            </p>
+            
+            <div class="mt-12 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="#consultation" class="bg-blue-600 hover:bg-blue-700 text-white px-9 py-4 rounded-full font-bold text-sm transition shadow-xl shadow-blue-600/25 flex items-center justify-center gap-3">
+                    <i class="fa-solid fa-comments"></i> <span>Mulai Konsultasi Chat</span>
+                </a>
+                <a href="https://www.behance.net/mixflowid" target="_blank" class="glass-panel hover:bg-white/90 text-slate-800 px-9 py-4 rounded-full font-bold text-sm transition flex items-center justify-center gap-3">
+                    <i class="fa-brands fa-behance text-blue-600"></i> Lihat Karya
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section (Tentang Agensi Kami) -->
+    <section id="about-us" class="py-28 relative bg-white/40 backdrop-blur-sm border-y border-white/60">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Tentang Agensi Kami</span>
+                    <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-4 text-slate-900">Membangun Identitas & Kepercayaan Brand Melalui Karya Visual Berstandar Tinggi</h2>
+                    <p class="mt-5 text-slate-600 leading-relaxed text-base">
+                        <b>Mixflow.id</b> hadir sebagai agensi kreatif dan production house multidisiplin yang berdedikasi untuk membantu korporat, instansi, dan brand komersial mentransformasikan ide menjadi karya visual yang elegan dan berdampak nyata.
+                    </p>
+                    <p class="mt-4 text-slate-600 leading-relaxed text-base">
+                        Kami percaya bahwa setiap brand memiliki cerita unik. Melalui pendekatan kreatif yang strategis, estetika desain modern, serta eksekusi produksi yang presisi, kami siap mengukuhkan prestise dan meningkatkan kepercayaan publik terhadap bisnis Anda.
+                    </p>
+                    <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="glass-card p-5 rounded-2xl">
+                            <div class="text-blue-600 font-bold text-xl mb-1"><i class="fa-solid fa-gem mr-2"></i> Standar Premium</div>
+                            <p class="text-xs text-slate-600 leading-relaxed">Setiap detail karya dirancang dengan standar kualitas tinggi untuk mencerminkan kredibilitas bisnis Anda.</p>
+                        </div>
+                        <div class="glass-card p-5 rounded-2xl">
+                            <div class="text-blue-600 font-bold text-xl mb-1"><i class="fa-solid fa-handshake mr-2"></i> Kolaborasi Luas</div>
+                            <p class="text-xs text-slate-600 leading-relaxed">Berpengalaman membersamai berbagai perusahaan terbuka dan CV terkemuka di dalam maupun luar kota.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="glass-card p-6 rounded-3xl flex flex-col justify-center text-center">
+                        <span class="text-3xl sm:text-4xl font-black text-slate-900 mb-2">100%</span>
+                        <span class="text-xs text-slate-500 uppercase tracking-wider font-bold">Komitmen & Profesionalisme</span>
+                    </div>
+                    <div class="glass-card p-6 rounded-3xl flex flex-col justify-center text-center">
+                        <span class="text-3xl sm:text-4xl font-black text-blue-600 mb-2">Top Tier</span>
+                        <span class="text-xs text-slate-500 uppercase tracking-wider font-bold">Estetika Visual & Strategi</span>
+                    </div>
+                    <div class="col-span-2 glass-panel p-6 sm:p-8 rounded-3xl border border-blue-200">
+                        <h4 class="text-lg font-bold text-slate-900 mb-3">Misi Utama Mixflow.id</h4>
+                        <p class="text-sm text-slate-700 leading-relaxed italic">
+                            "Menjadi mitra strategis terpercaya dalam bidang branding, pengelolaan media sosial, dan produksi multimedia yang tidak hanya indah secara visual, tetapi juga akselerator pertumbuhan bisnis Anda."
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FREE CONSULTATION & CHAT INTERACTIVE -->
+    <section id="consultation" class="py-28 relative">
+        <div class="max-w-4xl mx-auto px-6 sm:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Free Consultation</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-4 text-slate-900">Konsultasi Proyek Bersama Tim Mixflow</h2>
+                <p class="mt-4 text-slate-600 text-base leading-relaxed">Diskusikan ide kreatif, konsep visual, atau kebutuhan produksi Anda langsung melalui kolom chat interaktif di bawah ini.</p>
+            </div>
+
+            <!-- Full-Width Glassmorphism Chat Box -->
+            <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-white shadow-xl space-y-6">
+                <div class="flex items-center justify-between pb-4 border-b border-slate-200/60">
+                    <div class="flex items-center space-x-3">
+                        <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-sm shadow-md">MX</div>
+                        <div>
+                            <h3 class="text-base font-bold text-slate-900">Mixflow Creative Assistant</h3>
+                            <span class="text-xs text-emerald-600 flex items-center gap-1.5 font-semibold"><span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Online & Siap Membantu</span>
+                        </div>
+                    </div>
+                    <span class="text-xs text-slate-500 font-medium hidden sm:inline-block">Respon Cepat via WhatsApp</span>
+                </div>
+
+                <!-- Simulasi Chat Log -->
+                <div id="chat-messages" class="bg-white/60 backdrop-blur-md border border-white rounded-2xl p-5 h-72 overflow-y-auto space-y-4 text-sm shadow-inner">
+                    <div class="flex items-start gap-3">
+                        <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-xs flex-shrink-0">MX</div>
+                        <div class="bg-white/80 backdrop-blur-sm p-4 rounded-2xl rounded-tl-none text-slate-800 max-w-[85%] border border-slate-100 shadow-sm">
+                            Halo! Selamat datang di Mixflow.id. Silakan tuliskan detail kebutuhan proyek atau pertanyaan Anda di bawah ini, lalu klik tombol kirim untuk langsung terhubung dengan admin kami via WhatsApp.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Input Chat Klien -->
+                <div class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 uppercase mb-2 tracking-wider">Tuliskan Pesan / Konsultasi Proyek Anda</label>
+                        <div class="flex flex-col sm:flex-row gap-3">
+                            <input type="text" id="consultation-input" onkeypress="handleKeyPress(event)" class="flex-1 bg-white/80 backdrop-blur-md border border-slate-200 rounded-xl px-4 py-4 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition shadow-sm" placeholder="Contoh: Halo Min, mau tanya pembuatan company profile video untuk perusahaan...">
+                            <button onclick="sendConsultationMessage()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-8 py-4 rounded-xl transition shadow-lg shadow-blue-600/30 flex items-center justify-center gap-2.5 whitespace-nowrap">
+                                <i class="fa-brands fa-whatsapp text-lg"></i> <span>Kirim via WhatsApp</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Monthly Package Section -->
+    <section id="monthly-package" class="py-28 relative">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Paket Layanan Bulanan Utama</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-4 text-slate-900">Solusi Agensi Komprehensif</h2>
+                <p class="mt-4 text-slate-600 text-base leading-relaxed">Rangkaian layanan strategis, kreatif, dan produksi lapangan terpadu untuk memastikan pertumbuhan dan prestise brand Anda secara konsisten.</p>
+                
+                <div class="mt-8 glass-panel inline-flex flex-col sm:flex-row items-center gap-6 px-8 py-5 rounded-2xl border border-white shadow-lg">
+                    <div>
+                        <span class="text-xs text-slate-500 uppercase tracking-widest block font-bold">Total Investasi Utama</span>
+                        <span class="text-3xl font-black text-slate-900">Rp 4.800.000 <span class="text-sm font-normal text-slate-500">/ bulan</span></span>
+                    </div>
+                    <div class="hidden sm:block w-px h-10 bg-slate-200"></div>
+                    <div>
+                        <span class="text-xs text-slate-500 uppercase tracking-widest block font-bold">Skema Pembayaran</span>
+                        <span class="text-sm font-bold text-blue-600">50% DP (Termin 1) & 50% Pelunasan (Termin 2)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pillars Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-16">
+                <!-- Pilar 1 -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-blue-600 uppercase tracking-widest bg-blue-50 px-3.5 py-1.5 rounded-full border border-blue-100">Pilar 1</span>
+                            <span class="text-base font-bold text-slate-900">Rp 2.200.000</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Strategi, Creative Direction & Pendampingan</h3>
+                        <p class="text-sm text-slate-600 mb-6">Menentukan arah branding, perencanaan konten, dan koordinasi manajemen.</p>
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-blue-600 mt-1"></i> <span><b>Brand Strategy & Creative Direction (Rp 1.2M):</b> Editorial plan, moodboard visual, & storyboard script.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-blue-600 mt-1"></i> <span><b>Asset & Account Management (Rp 1.0M):</b> Cloud master file, pendampingan harian, & Evaluation Meeting bersama Founder.</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Paket Pilar 1: Strategi & Pendampingan', 'Rp 2.200.000')" class="mt-8 w-full bg-white/80 hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-3.5 rounded-xl transition border border-slate-200 hover:border-blue-600 text-sm shadow-sm">Pilih Pilar Ini</button>
+                </div>
+
+                <!-- Pilar 2 -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-indigo-600 uppercase tracking-widest bg-indigo-50 px-3.5 py-1.5 rounded-full border border-indigo-100">Pilar 2</span>
+                            <span class="text-base font-bold text-slate-900">Rp 1.800.000</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Post-Production & Desain Visual</h3>
+                        <p class="text-sm text-slate-600 mb-6">Pengolahan aset mentah menjadi materi visual siap tayang berstandar tinggi.</p>
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-indigo-600 mt-1"></i> <span><b>Post-Production Video (Rp 1.2M):</b> 8 video short-form (Reels/TikTok/Shorts), pacing sinematik, color grading luxury.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-indigo-600 mt-1"></i> <span><b>Digital Photo & Graphics (Rp 600k):</b> Retouching 15 foto katalog & pembuatan 4 desain graphic feed/carousel.</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Paket Pilar 2: Post-Production & Visual', 'Rp 1.800.000')" class="mt-8 w-full bg-white/80 hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-3.5 rounded-xl transition border border-slate-200 hover:border-blue-600 text-sm shadow-sm">Pilih Pilar Ini</button>
+                </div>
+
+                <!-- Pilar 3 -->
+                <div class="glass-card p-8 rounded-3xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="text-xs font-bold text-rose-600 uppercase tracking-widest bg-rose-50 px-3.5 py-1.5 rounded-full border border-rose-100">Pilar 3</span>
+                            <span class="text-base font-bold text-slate-900">Rp 800.000</span>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Produksi & Lapangan (Production Day)</h3>
+                        <p class="text-sm text-slate-600 mb-6">Eksekusi teknis pengambilan gambar langsung di lokasi klien.</p>
+                        <ul class="space-y-3 text-sm text-slate-600">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-rose-600 mt-1"></i> <span><b>Fee Videografer (Rp 500k):</b> Kompensasi eksekusi teknis shooting (framing, lighting, audio) selama 1 sesi produksi.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-check text-rose-600 mt-1"></i> <span><b>Biaya Operasional Field (Rp 300k):</b> Transportasi, konsumsi kru, & kebutuhan pendukung di lapangan.</span></li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Paket Pilar 3: Produksi & Lapangan', 'Rp 800.000')" class="mt-8 w-full bg-white/80 hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-3.5 rounded-xl transition border border-slate-200 hover:border-blue-600 text-sm shadow-sm">Pilih Pilar Ini</button>
+                </div>
+            </div>
+
+            <!-- Rules of Engagement / CTA Card -->
+            <div class="glass-panel p-8 sm:p-12 rounded-3xl border border-white shadow-xl flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="max-w-2xl">
+                    <h4 class="text-2xl font-bold text-slate-900 mb-3">Aturan Main & Ketentuan Layanan (SLA)</h4>
+                    <p class="text-sm text-slate-600 leading-relaxed mb-4">
+                        <b>Penunjukan PIC:</b> Klien menunjuk 1 PIC Utama sebagai pintu komunikasi tunggal.<br>
+                        <b>Kuota Revisi:</b> Maksimal 2x revisi minor per item konten sebelum tahap finalisasi.<br>
+                        <b>Serah Terima Aset:</b> Master File High-Resolution diserahkan via Google Drive setelah pelunasan akhir bulan.
+                    </p>
+                </div>
+                <div>
+                    <a href="https://wa.me/6282220167751?text=Halo%20Admin%20Mixflow,%20saya%20tertarik%20mengambil%20Paket%20Layanan%20Bulanan%20Utama%20senilai%20Rp%204.800.000%20per%20bulan." target="_blank" class="bg-blue-600 hover:bg-blue-700 text-white px-9 py-4 rounded-full font-bold text-sm transition shadow-xl shadow-blue-600/30 flex items-center justify-center gap-3 whitespace-nowrap">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> <span>Ambil Paket Utama (Rp 4.8 Juta)</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services / Pricelist Section -->
+    <section id="services" class="py-28 relative">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Luxury Pricelist 2026</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-4 text-slate-900">Pilih Kategori Layanan Mixflow</h2>
+                <p class="mt-4 text-slate-600 text-base leading-relaxed">Transparansi investasi layanan profesional dengan standar kualitas tertinggi.</p>
+                
+                <!-- Category Tabs -->
+                <div class="flex flex-wrap justify-center gap-3 mt-10">
+                    <button onclick="filterCategory('all')" id="btn-all" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-blue-600 text-white shadow-md shadow-blue-600/30">Semua Layanan</button>
+                    <button onclick="filterCategory('companyprofile')" id="btn-companyprofile" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">1. Company Profile</button>
+                    <button onclick="filterCategory('branding')" id="btn-branding" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">2. Branding</button>
+                    <button onclick="filterCategory('socmed')" id="btn-socmed" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">3. Social Media</button>
+                    <button onclick="filterCategory('socmedvideo')" id="btn-socmedvideo" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">4. Socmed & Video</button>
+                    <button onclick="filterCategory('photo')" id="btn-photo" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">5. Foto & Video General</button>
+                    <button onclick="filterCategory('aftermovie')" id="btn-aftermovie" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">6. After Movie</button>
+                    <button onclick="filterCategory('birthday')" id="btn-birthday" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">7. Birthday</button>
+                    <button onclick="filterCategory('graduation')" id="btn-graduation" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">8. Graduation</button>
+                    <button onclick="filterCategory('design')" id="btn-design" class="cat-btn px-5 py-3 rounded-full text-xs font-bold transition bg-white/80 backdrop-blur-md text-slate-700 hover:bg-white border border-slate-200">9. Banner & Kalender</button>
+                </div>
+            </div>
+
+            <!-- Pricelist Cards Grid -->
+            <div id="pricelist-container" class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                <!-- COMPANY PROFILE: BASIC -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="companyprofile">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">COMPANY PROFILE - BASIC</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Company Profile Basic</h3>
+                        <p class="text-slate-600 text-sm mt-2">Video profil perusahaan esensial untuk instansi atau UMKM.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 2.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Durasi video 1 - 2 Menit</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 1 Hari Sesi Pengambilan Gambar (Shooting)</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Konsep Storyboard & Voice Over Standar</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Color Grading & Background Music Lisensi</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 2x Revisi Minor</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Company Profile Basic', 'Rp 2.500.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- COMPANY PROFILE: PRO -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="companyprofile">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">COMPANY PROFILE - PRO</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Company Profile Pro</h3>
+                        <p class="text-slate-600 text-sm mt-2">Produksi komprehensif dengan sinematografi tingkat lanjut.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 4.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Durasi video 3 - 5 Menit</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Hingga 2 Hari Sesi Shooting / Multi-Location</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Dilengkapi Shot Udara (Drone Cinematic)</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Professional Voice Over & Sound Design</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 3x Revisi & Full HD Master Output</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Company Profile Pro', 'Rp 4.500.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- COMPANY PROFILE: PREMIUM -->
+                <div class="card-item glass-panel rounded-3xl p-8 border-2 border-blue-500 relative flex flex-col justify-between shadow-2xl shadow-blue-500/10" data-category="companyprofile">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider shadow">Best Corporate</div>
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">COMPANY PROFILE - PREMIUM</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Company Profile Premium</h3>
+                        <p class="text-slate-600 text-sm mt-2">Kelas korporat tinggi dengan sutradara & kru lengkap.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 7.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Durasi video 5 - 8 Menit (High-End Production)</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Full Crew (Director, DOP, Lighting & Sound Man)</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Drone Cinematic 4K & Interview Pimpinan</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Motion Graphic & Cinematic Visual Effects (VFX)</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Bonus: 3 Teaser Pendek untuk Reels/TikTok</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Company Profile Premium', 'Rp 7.500.000')" class="mt-10 w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-blue-600/30">Pilih Paket</button>
+                </div>
+
+                <!-- 1. BRANDING PACKAGE: BASIC -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="branding">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">BRANDING - BASIC</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Branding Basic</h3>
+                        <p class="text-slate-600 text-sm mt-2">Penyempurnaan logo & identitas visual awal.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 1.250.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Penyempurnaan logo lama</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Perbaikan proporsi & keseimbangan logo</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Color palette brand</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> File AI, PDF, PNG, JPG</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 2x Revisi</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Branding Basic', 'Rp 1.250.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 2. BRANDING PACKAGE: PRO -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="branding">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">BRANDING - PRO</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Branding Pro</h3>
+                        <p class="text-slate-600 text-sm mt-2">Solusi lengkap sistem identitas perusahaan.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 2.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Semua fitur Basic</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Brand identity system</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Primary & secondary logo</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Typography recommendation</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 5 Mockup premium & 3x Revisi</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Branding Pro', 'Rp 2.500.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 3. BRANDING PACKAGE: PREMIUM -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="branding">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">BRANDING - PREMIUM</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Branding Premium</h3>
+                        <p class="text-slate-600 text-sm mt-2">Modernisasi logo tanpa menghilangkan karakter asli.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 3.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Semua fitur Professional</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Color palette lengkap & Typography system</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 10 Mockup premium</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Brand guideline 10-15 halaman</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 5x Revisi</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Branding Premium', 'Rp 3.500.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 4. BRANDING PACKAGE: EXCLUSIVE -->
+                <div class="card-item glass-panel rounded-3xl p-8 border-2 border-blue-500 relative flex flex-col justify-between shadow-2xl shadow-blue-500/10" data-category="branding">
+                    <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold px-4 py-1 rounded-full uppercase tracking-wider shadow">Top Corporate</div>
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-blue-50 text-blue-600 border border-blue-100 mb-5">BRANDING - EXCLUSIVE</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Branding Exclusive</h3>
+                        <p class="text-slate-600 text-sm mt-2">Solusi korporat terlengkap dengan strategi brand.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 4.500.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Semua fitur Premium</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Brand strategy sederhana & Logo variations lengkap</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> Stationery mockup & Social media branding kit</li>
+                            <li><i class="fa-solid fa-check text-blue-600 mr-2.5"></i> 20+ Premium mockup & Brand guideline profesional</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Branding Exclusive', 'Rp 4.500.000')" class="mt-10 w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-blue-600/30">Pilih Paket</button>
+                </div>
+
+                <!-- 5. SOCIAL MEDIA DESIGN: BASIC -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmed">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-indigo-50 text-indigo-600 border border-indigo-100 mb-5">SOCMED DESIGN - BASIC</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Desain Feed Basic</h3>
+                        <p class="text-slate-600 text-sm mt-2">Kelola estetika feed akun sosial media bisnis Anda.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 750.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 12 Desain Feed Premium</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Basic Copywriting & Content Planning</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 2x Revisi per desain & File HD</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Bonus: Highlight cover, 5 Template story, Kalender konten</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed Design Basic', 'Rp 750.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 6. SOCIAL MEDIA DESIGN: PRO -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmed">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-indigo-50 text-indigo-600 border border-indigo-100 mb-5">SOCMED DESIGN - PRO</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Desain Feed Pro</h3>
+                        <p class="text-slate-600 text-sm mt-2">Paket konten pro dengan riset kompetitor.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 1.150.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 16 Desain Feed Premium</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Content Strategy & Content Calendar</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 2x Revisi per desain & File HD</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Bonus: 10 Story template, FB cover, WA Catalog, Thumbnail reels</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed Design Pro', 'Rp 1.150.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 7. SOCIAL MEDIA DESIGN: PREMIUM -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmed">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-indigo-50 text-indigo-600 border border-indigo-100 mb-5">SOCMED DESIGN - PREMIUM</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Desain Feed Premium</h3>
+                        <p class="text-slate-600 text-sm mt-2">Dominasi penuh estetika sosmed dengan template Canva.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 1.750.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 24 Desain Feed Premium</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Premium Copywriting & Riset Kompetitor</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> 3x Revisi per desain & Prioritas pengerjaan</li>
+                            <li><i class="fa-solid fa-check text-indigo-600 mr-2.5"></i> Bonus: 15 Template story, Template Canva editable, Panduan digital</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed Design Premium', 'Rp 1.750.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 8. SOCIAL MEDIA & VIDEO BRANDING: BASIC -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmedvideo">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-50 text-purple-600 border border-purple-100 mb-5">VIDEO BRANDING - BASIC</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Socmed & Video Basic</h3>
+                        <p class="text-slate-600 text-sm mt-2">Desain feed + Video reels cinematic bulanan.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 1.500.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 12 Desain Feed & 12 Caption Copywriting</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 4 Video Reels Cinematic</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Admin Posting Instagram & Facebook</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Konsultasi Branding 1x/bulan</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed & Video Basic', 'Rp 1.500.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 9. SOCIAL MEDIA & VIDEO BRANDING: PRO -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmedvideo">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-50 text-purple-600 border border-purple-100 mb-5">VIDEO BRANDING - PRO</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Socmed & Video Pro</h3>
+                        <p class="text-slate-600 text-sm mt-2">Solusi pertumbuhan konten video reels optimal.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 2.750.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 16 Desain Feed & 16 Caption Persuasive</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 6 Video Reels Cinematic & 1 Short Company Profile</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Basic SEO Caption & Monthly Insight Report</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Bonus: Highlight, FB Cover, WA Catalog Design</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed & Video Pro', 'Rp 2.750.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 10. SOCIAL MEDIA & VIDEO BRANDING: PREMIUM -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="socmedvideo">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-purple-50 text-purple-600 border border-purple-100 mb-5">VIDEO BRANDING - PREMIUM</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Socmed & Video Premium</h3>
+                        <p class="text-slate-600 text-sm mt-2">Dominasi penuh pemasaran digital korporat.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 4.500.000</span> <span class="text-slate-500 text-sm">/bln</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 24 Feed & 24 Story Design Premium</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> 8 Video Reels Cinematic & Content Strategy</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Branding Consultation & Full File Master & HD</li>
+                            <li><i class="fa-solid fa-check text-purple-600 mr-2.5"></i> Bonus: Landing Page Sederhana, Template Canva, WA Marketing Design</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Socmed & Video Premium', 'Rp 4.500.000 / bulan')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 11. FOTO & VIDEO GENERAL: ENGAGEMENT -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="photo">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-cyan-50 text-cyan-600 border border-cyan-100 mb-5">FOTO & VIDEO - ENGAGEMENT</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Engagement Package</h3>
+                        <p class="text-slate-600 text-sm mt-2">Pilihan paket dokumentasi pertunangan lengkap.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 800k - Rp 5 Juta</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-cyan-600 mr-2.5"></i> <b>Basic (Rp 800rb):</b> 1 Fotografer, 4 jam, Cetak 12R + Frame.</li>
+                            <li><i class="fa-solid fa-check text-cyan-600 mr-2.5"></i> <b>Premium (Rp 1.4jt):</b> 2 Fotografer, Album magnetic, Cetak 4R.</li>
+                            <li><i class="fa-solid fa-check text-cyan-600 mr-2.5"></i> <b>Gold (Rp 2jt):</b> 1 Fotografer & 1 Videografer, Teaser cinematic.</li>
+                            <li><i class="fa-solid fa-check text-cyan-600 mr-2.5"></i> <b>Luxury (Rp 5jt):</b> Album magazine 20x30, Cetak 16R + Frame.</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Engagement Package (General)', 'Mulai Rp 800.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 12. AFTER MOVIE EVENT -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="aftermovie">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-rose-50 text-rose-600 border border-rose-100 mb-5">AFTER MOVIE EVENT</div>
+                        <h3 class="text-2xl font-bold text-slate-900">After Movie Documentation</h3>
+                        <p class="text-slate-600 text-sm mt-2">Dokumentasi video event, seminar, dan korporat.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 800k - Rp 3.2 Juta</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-rose-600 mr-2.5"></i> <b>Basic (Rp 800rb):</b> 1 Videografer (4 jam), Video ±1 menit.</li>
+                            <li><i class="fa-solid fa-check text-rose-600 mr-2.5"></i> <b>Pro (Rp 1.75jt):</b> 1 Videografer + Asisten (8 jam), 2 Reels, Drone*.</li>
+                            <li><i class="fa-solid fa-check text-rose-600 mr-2.5"></i> <b>Premium (Rp 3.2jt):</b> 2 Videografer (8 jam), Video 3-5 menit, Drone.</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('After Movie Event', 'Mulai Rp 800.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 13. BIRTHDAY DOCUMENTATION -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="birthday">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-amber-50 text-amber-600 border border-amber-100 mb-5">BIRTHDAY DOKUMENTASI</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Birthday Professional</h3>
+                        <p class="text-slate-600 text-sm mt-2">Abadikan perayaan ulang tahun istimewa Anda.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 750k - Rp 2.5 Juta</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-amber-600 mr-2.5"></i> <b>Basic (Rp 750rb):</b> 1 Fotografer, 60+ foto edit color.</li>
+                            <li><i class="fa-solid fa-check text-amber-600 mr-2.5"></i> <b>Premium (Rp 1.25jt):</b> Fotografer + Videografer, Teaser.</li>
+                            <li><i class="fa-solid fa-check text-amber-600 mr-2.5"></i> <b>Gold (Rp 1.75jt):</b> Cetak foto 10R + Frame.</li>
+                            <li><i class="fa-solid fa-check text-amber-600 mr-2.5"></i> <b>Luxury (Rp 2.5jt):</b> Highlight video & Reels IG/TikTok.</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Birthday Documentation', 'Mulai Rp 750.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 14. GRADUATION PHOTOSHOOT -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="graduation">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-50 text-sky-600 border border-sky-100 mb-5">GRADUATION PHOTOSHOOT</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Graduation Moment</h3>
+                        <p class="text-slate-600 text-sm mt-2">Sesi foto wisuda profesional di area kampus.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Rp 350k - Rp 850k</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-sky-600 mr-2.5"></i> <b>Basic (Rp 350rb):</b> Max 30 menit, 30+ softfile, 10 foto retouch.</li>
+                            <li><i class="fa-solid fa-check text-sky-600 mr-2.5"></i> <b>Pro (Rp 550rb):</b> 60 menit, 15 foto retouch, Free reels filmic.</li>
+                            <li><i class="fa-solid fa-check text-sky-600 mr-2.5"></i> <b>Premium (Rp 850rb):</b> 2 spot foto, 25 retouch, Cinematic reels.</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Graduation Photoshoot', 'Mulai Rp 350.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+                <!-- 15. BANNER, KALENDER & SERTIFIKAT -->
+                <div class="card-item glass-card rounded-3xl p-8 flex flex-col justify-between" data-category="design">
+                    <div>
+                        <div class="inline-block px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-600 border border-emerald-100 mb-5">DESIGN BANNER & CALENDAR</div>
+                        <h3 class="text-2xl font-bold text-slate-900">Desain Banner & Kalender</h3>
+                        <p class="text-slate-600 text-sm mt-2">Jasa desain grafis siap cetak untuk umrah & perusahaan.</p>
+                        <div class="mt-6"><span class="text-3xl font-black text-slate-900">Mulai Rp 50.000</span></div>
+                        <ul class="mt-6 space-y-3.5 text-sm text-slate-600">
+                            <li><i class="fa-solid fa-check text-emerald-600 mr-2.5"></i> <b>Desain Sertifikat:</b> Rp 50.000 / slide</li>
+                            <li><i class="fa-solid fa-check text-emerald-600 mr-2.5"></i> <b>Desain Banner Umrah:</b> Rp 75.000 / slide</li>
+                            <li><i class="fa-solid fa-check text-emerald-600 mr-2.5"></i> <b>Desain Kalender Umrah:</b> Rp 100.000 / slide</li>
+                        </ul>
+                    </div>
+                    <button onclick="openModal('Desain Banner, Kalender & Sertifikat', 'Mulai Rp 50.000')" class="mt-10 w-full bg-white hover:bg-blue-600 hover:text-white text-slate-800 font-bold py-4 rounded-xl transition border border-slate-200 shadow-sm">Pilih Paket</button>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Price Estimator / Calculator Section -->
+    <section id="calculator" class="py-28 relative bg-white/40 backdrop-blur-sm border-t border-white/60">
+        <div class="max-w-6xl mx-auto px-6 sm:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Smart Estimator</span>
+                <h2 class="text-3xl sm:text-5xl font-extrabold tracking-tight mt-4 text-slate-900">Kalkulator Biaya Proyek Otomatis</h2>
+                <p class="mt-4 text-slate-600 text-base leading-relaxed">Pilih kategori layanan, tier, dan kebutuhan tambahan Anda untuk langsung menghitung estimasi investasi secara instan.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-start mb-12">
+                <!-- Form Inputs -->
+                <div class="lg:col-span-2 glass-panel p-8 sm:p-10 rounded-3xl border border-white shadow-xl space-y-8">
+                    <!-- 1. Kategori Layanan -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center text-xs font-bold shadow-md shadow-blue-600/30">1</span>
+                            <span>Pilih Kategori Layanan Utama</span>
+                        </label>
+                        <select id="calc-category" onchange="updateCalcTiers()" class="w-full bg-white/80 backdrop-blur-md border border-slate-200 rounded-xl px-4 py-3.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition shadow-sm">
+                            <option value="companyprofile">Company Profile Video Production</option>
+                            <option value="branding">Branding Identity Corporate (Logo & Guideline)</option>
+                            <option value="socmed">Social Media Design & Content (Bulanan)</option>
+                            <option value="socmedvideo">Social Media & Video Branding (Bulanan)</option>
+                            <option value="photo">Foto & Video General (Engagement / Wedding)</option>
+                            <option value="aftermovie">After Movie Event Documentation</option>
+                            <option value="birthday">Birthday Documentation Professional</option>
+                            <option value="graduation">Graduation Photoshoot Moment</option>
+                            <option value="design">Desain Banner, Kalender & Sertifikat</option>
+                        </select>
+                    </div>
+
+                    <!-- 2. Paket / Tier -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center text-xs font-bold shadow-md shadow-blue-600/30">2</span>
+                            <span>Pilih Paket / Tier Kualitas</span>
+                        </label>
+                        <select id="calc-tier" onchange="calculateTotal()" class="w-full bg-white/80 backdrop-blur-md border border-slate-200 rounded-xl px-4 py-3.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition shadow-sm">
+                            <!-- Populated dynamically -->
+                        </select>
+                    </div>
+
+                    <!-- 3. Add-ons Tambahan -->
+                    <div>
+                        <label class="block text-sm font-bold text-slate-900 mb-3 flex items-center gap-2">
+                            <span class="w-7 h-7 rounded-lg bg-blue-600 text-white flex items-center justify-center text-xs font-bold shadow-md shadow-blue-600/30">3</span>
+                            <span>Opsi Tambahan (Add-ons Opsional)</span>
+                        </label>
+                        <div id="calc-addons" class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <!-- Populated dynamically -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result & Checkout Summary Card -->
+                <div class="glass-panel p-8 rounded-3xl border-2 border-blue-500/50 relative sticky top-32 shadow-2xl shadow-blue-500/10">
+                    <h3 class="text-xl font-bold text-slate-900 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-file-invoice-dollar text-blue-600"></i> Ringkasan Estimasi
+                    </h3>
+                    <div class="space-y-4 py-4 border-y border-slate-200/60 text-sm">
+                        <div class="flex justify-between text-slate-600">
+                            <span id="summary-service-name" class="font-medium">Company Profile Basic</span>
+                            <span id="summary-service-price" class="font-bold text-slate-900">Rp 2.500.000</span>
+                        </div>
+                        <div id="summary-addons-list" class="space-y-2 text-xs text-slate-500">
+                            <!-- Dynamic add-ons summary -->
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 pt-2">
+                        <span class="text-xs uppercase tracking-widest text-slate-500 font-bold block mb-1">Total Estimasi Biaya</span>
+                        <div id="summary-total" class="text-3xl font-black text-slate-900">Rp 2.500.000</div>
+                        <p class="text-[11px] text-slate-500 mt-1.5">*Harga belum termasuk penyesuaian khusus atau transport luar kota jika ada.</p>
+                    </div>
+
+                    <button onclick="bookFromCalculator()" class="mt-8 w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-blue-600/30 flex items-center justify-center gap-2.5">
+                        <i class="fa-brands fa-whatsapp text-lg"></i> <span>Pesan via WhatsApp</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Additional Notes / Catatan Tambahan Kalkulator -->
+            <div class="glass-panel p-8 sm:p-10 rounded-3xl border border-white shadow-xl">
+                <h4 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2.5">
+                    <i class="fa-solid fa-circle-info text-blue-600"></i> Catatan Tambahan & Ketentuan Layanan Kalkulator
+                </h4>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-xs text-slate-600 leading-relaxed">
+                    <div class="space-y-2">
+                        <div class="font-bold text-slate-900 text-sm flex items-center gap-2"><i class="fa-solid fa-credit-card text-blue-600"></i> Sistem Pembayaran (DP)</div>
+                        <p>Pengerjaan proyek atau sesi liputan baru akan dijadwalkan setelah pembayaran Down Payment (DP) minimum sebesar 50% diterima sebagai tanda jadi resmi (non-refundable).</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="font-bold text-slate-900 text-sm flex items-center gap-2"><i class="fa-solid fa-map-location-dot text-blue-600"></i> Cakupan Wilayah & Transport</div>
+                        <p>Rate harga dasar di atas berlaku untuk wilayah Kabupaten Pati dan sekitarnya. Untuk lokasi di luar Kabupaten Pati, akan dikenakan penyesuaian biaya transportasi serta akomodasi kru.</p>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="font-bold text-slate-900 text-sm flex items-center gap-2"><i class="fa-solid fa-clock-rotate-left text-blue-600"></i> Revisi & Pengerjaan</div>
+                        <p>Batas revisi disesuaikan dengan paket pilihan (umumnya 2-3x revisi minor). Estimasi pengerjaan reguler berkisar antara 3 hingga 30 hari kerja tergantung tingkat kompleksitas proyek.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section / Tentang Kreator -->
+    <section id="about" class="py-28 relative">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-blue-600 font-bold text-xs uppercase tracking-[0.2em] bg-blue-50/80 backdrop-blur-md px-4 py-1.5 rounded-full border border-blue-100">Tentang Kreator</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold tracking-tight mt-4 text-slate-900">Ahmad Nor Kholis, S.Sos</h2>
+                <p class="mt-5 text-slate-600 leading-relaxed text-base font-normal">
+                    Seorang generalist berpengalaman luas dalam kolaborasi proyek kreatif bersama berbagai PT dan CV nasional. Berbasis di Kembang, Dukuhseti, Pati, siap membawa standar visual tertinggi untuk bisnis Anda.
+                </p>
+                <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="glass-card p-5 rounded-2xl">
+                        <h4 class="text-base font-bold text-slate-900 mb-2">Education</h4>
+                        <p class="text-xs text-slate-600">S1 Komunikasi Penyiaran Islam, Institut Mathali'ul Falah.</p>
+                    </div>
+                    <div class="glass-card p-5 rounded-2xl">
+                        <h4 class="text-base font-bold text-slate-900 mb-2">Expertise</h4>
+                        <p class="text-xs text-slate-600 leading-relaxed">Brand Designer, Filmmaker, Content Creator, Music Composer, Motion Graphic, Sound Designer, Editor, Social Media Manager, Digital Marketer, Copywriter & Art Director.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="glass-panel p-8 sm:p-10 rounded-3xl relative border border-white shadow-xl">
+                <h3 class="text-xl font-bold mb-6 text-slate-900 tracking-wide">Informasi & Kontak Eksklusif</h3>
+                <ul class="space-y-5 text-slate-700 text-sm">
+                    <li class="flex items-center gap-4"><div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100 shadow-sm"><i class="fa-solid fa-phone"></i></div> <span>Chat Admin: <a href="https://wa.me/6282220167751" target="_blank" class="text-blue-600 hover:underline font-bold">082220167751</a></span></li>
+                    <li class="flex items-center gap-4"><div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100 shadow-sm"><i class="fa-solid fa-envelope"></i></div> <span>Email: <a href="mailto:mixflowid@gmail.com" class="text-blue-600 hover:underline font-bold">mixflowid@gmail.com</a></span></li>
+                    <li class="flex items-center gap-4"><div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100 shadow-sm"><i class="fa-brands fa-instagram"></i></div> <span>Instagram: <a href="https://instagram.com/mixflow.id" target="_blank" class="text-blue-600 hover:underline font-bold">mixflow.id</a></span></li>
+                    <li class="flex items-center gap-4"><div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100 shadow-sm"><i class="fa-brands fa-behance"></i></div> <span>Behance Proyek: <a href="https://www.behance.net/mixflowid" target="_blank" class="text-blue-600 hover:underline font-bold">Lihat Karya</a></span></li>
+                    <li class="flex items-center gap-4"><div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center text-blue-600 border border-blue-100 shadow-sm"><i class="fa-solid fa-location-dot"></i></div> <span>Alamat: Kembang Dukuhseti Pati</span></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="glass-panel border-t border-white/60 py-14">
+        <div class="max-w-7xl mx-auto px-6 sm:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <span class="text-xl font-bold tracking-tight text-slate-900">MIX<span class="text-blue-600">FLOW.ID</span></span>
+            </div>
+            <p class="text-sm text-slate-500">&copy; 2026 Ahmad Nor Kholis / Mixflow Creative. All rights reserved.</p>
+            <div class="flex space-x-6 text-slate-600">
+                <a href="mailto:mixflowid@gmail.com" class="hover:text-blue-600 transition text-lg" title="Email"><i class="fa-solid fa-envelope"></i></a>
+                <a href="https://instagram.com/mixflow.id" target="_blank" class="hover:text-blue-600 transition text-lg" title="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.behance.net/mixflowid" target="_blank" class="hover:text-blue-600 transition text-sm font-bold flex items-center gap-1.5 bg-white/80 px-3.5 py-2 rounded-lg border border-slate-200 hover:border-blue-600 shadow-sm"><i class="fa-brands fa-behance text-blue-600"></i> Lihat Karya</a>
+                <a href="https://wa.me/6282220167751" target="_blank" class="hover:text-blue-600 transition text-lg" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom Luxury Modal -->
+    <div id="order-modal" class="hidden fixed inset-0 z-50 bg-slate-950/40 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="glass-panel rounded-3xl max-w-md w-full p-8 relative shadow-2xl border border-white">
+            <button onclick="closeModal()" class="absolute top-5 right-5 text-slate-400 hover:text-slate-800"><i class="fa-solid fa-xmark text-xl"></i></button>
+            <h3 id="modal-title" class="text-2xl font-bold mb-1 text-slate-900">Pesan Layanan</h3>
+            <p id="modal-price" class="text-sm font-semibold text-blue-600 mb-6"></p>
+            <p class="text-sm text-slate-600 mb-6">Isi data di bawah ini untuk terhubung langsung dengan admin Mixflow Creative via WhatsApp.</p>
+            
+            <form onsubmit="handleFormSubmit(event)" class="space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Nama Lengkap / Brand</label>
+                    <input type="text" id="client-name" required class="w-full bg-white/80 backdrop-blur-md border border-slate-300 rounded-xl px-4 py-3.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition shadow-sm" placeholder="Masukkan nama Anda">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-slate-700 uppercase mb-1.5 tracking-wider">Catatan / Tanggal Acara</label>
+                    <input type="text" id="client-note" class="w-full bg-white/80 backdrop-blur-md border border-slate-300 rounded-xl px-4 py-3.5 text-sm text-slate-900 focus:outline-none focus:border-blue-600 transition shadow-sm" placeholder="Misal: Tanggal 25 Agustus">
+                </div>
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 rounded-xl transition shadow-lg shadow-blue-600/30 flex items-center justify-center gap-2 mt-3">
+                    <i class="fa-brands fa-whatsapp text-lg"></i> <span>Kirim Pesan ke WhatsApp</span>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Chat Consultation Logic
+        function handleKeyPress(e) {
+            if (e.key === 'Enter') {
+                sendConsultationMessage();
+            }
+        }
+
+        function sendConsultationMessage() {
+            const input = document.getElementById('consultation-input');
+            const message = input.value.trim();
+            if (!message) return;
+
+            const chatMessages = document.getElementById('chat-messages');
+
+            // Append User Message
+            const userMsgDiv = document.createElement('div');
+            userMsgDiv.className = "flex items-start justify-end gap-3";
+            userMsgDiv.innerHTML = `
+                <div class="bg-blue-600 p-4 rounded-2xl rounded-tr-none text-white max-w-[85%] shadow-md">
+                    ${message}
+                </div>
+                <div class="w-8 h-8 rounded-full bg-slate-200 flex items-center justify-center text-slate-800 font-bold text-xs flex-shrink-0">Anda</div>
+            `;
+            chatMessages.appendChild(userMsgDiv);
+            input.value = '';
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+
+            // Simulate Admin / Assistant Reply & WhatsApp Redirection
+            setTimeout(() => {
+                const replyDiv = document.createElement('div');
+                replyDiv.className = "flex items-start gap-3";
+                replyDiv.innerHTML = `
+                    <div class="w-8 h-8 rounded-full bg-blue-600 flex items-center justify-center text-white font-bold text-xs flex-shrink-0">MX</div>
+                    <div class="bg-white/80 backdrop-blur-sm p-4 rounded-2xl rounded-tl-none text-slate-800 max-w-[85%] border border-slate-100 shadow-sm">
+                        Terima kasih atas pesan Anda! Saya akan mengarahkan Anda langsung ke WhatsApp Admin Mixflow Creative untuk mendiskusikan hal ini lebih lanjut.
+                    </div>
+                `;
+                chatMessages.appendChild(replyDiv);
+                chatMessages.scrollTop = chatMessages.scrollHeight;
+
+                setTimeout(() => {
+                    const whatsappUrl = `https://wa.me/6282220167751?text=${encodeURIComponent("Halo Admin Mixflow, saya ingin berkonsultasi mengenai: " + message)}`;
+                    window.open(whatsappUrl, '_blank');
+                }, 1200);
+            }, 800);
+        }
+
+        // Pricelist & Calculator Dataset
+        const pricingData = {
+            companyprofile: {
+                name: "Company Profile Video Production",
+                tiers: [
+                    { name: "Company Profile Basic", price: 2500000 },
+                    { name: "Company Profile Pro", price: 4500000 },
+                    { name: "Company Profile Premium", price: 7500000 }
+                ],
+                addons: [
+                    { name: "Drone Pilot 4K Cinematic", price: 500000 },
+                    { name: "Voice Over Profesional Multi-Bahasa", price: 350000 },
+                    { name: "Motion Graphic / Infographic Animasi", price: 600000 }
+                ]
+            },
+            branding: {
+                name: "Branding Identity Corporate",
+                tiers: [
+                    { name: "Branding Basic", price: 1250000 },
+                    { name: "Branding Pro", price: 2500000 },
+                    { name: "Branding Premium", price: 3500000 },
+                    { name: "Branding Exclusive", price: 4500000 }
+                ],
+                addons: [
+                    { name: "Brand Guideline Book", price: 500000 },
+                    { name: "Stationery Design", price: 350000 },
+                    { name: "Social Media Kit", price: 500000 },
+                    { name: "Company Profile Design", price: 1500000 }
+                ]
+            },
+            socmed: {
+                name: "Social Media Design (Bulanan)",
+                tiers: [
+                    { name: "Desain Feed Basic (12 Desain)", price: 750000 },
+                    { name: "Desain Feed Pro (16 Desain)", price: 1150000 },
+                    { name: "Desain Feed Premium (24 Desain)", price: 1750000 }
+                ],
+                addons: [
+                    { name: "Extra Instagram Story Template", price: 150000 },
+                    { name: "WhatsApp Catalog Design", price: 200000 },
+                    { name: "Thumbnail Reels Package", price: 150000 }
+                ]
+            },
+            socmedvideo: {
+                name: "Social Media & Video Branding",
+                tiers: [
+                    { name: "Socmed & Video Basic", price: 1500000 },
+                    { name: "Socmed & Video Pro", price: 2750000 },
+                    { name: "Socmed & Video Premium", price: 4500000 }
+                ],
+                addons: [
+                    { name: "Extra Reels Cinematic", price: 250000 },
+                    { name: "Landing Page Sederhana", price: 750000 },
+                    { name: "Monthly Report & SEO Caption", price: 300000 }
+                ]
+            },
+            photo: {
+                name: "Foto & Video General (Engagement)",
+                tiers: [
+                    { name: "Engagement Basic", price: 800000 },
+                    { name: "Engagement Premium", price: 1400000 },
+                    { name: "Engagement Gold", price: 2000000 },
+                    { name: "Engagement Luxury", price: 5000000 }
+                ],
+                addons: [
+                    { name: "Drone Documentation", price: 350000 },
+                    { name: "Extra Magazine Album", price: 650000 },
+                    { name: "Express Editing", price: 300000 }
+                ]
+            },
+            aftermovie: {
+                name: "After Movie Event Documentation",
+                tiers: [
+                    { name: "After Movie Basic", price: 800000 },
+                    { name: "After Movie Pro", price: 1750000 },
+                    { name: "After Movie Premium", price: 3200000 }
+                ],
+                addons: [
+                    { name: "Dokumentasi Foto Event", price: 500000 },
+                    { name: "Drone Pilot Service", price: 250000 },
+                    { name: "Videografer Tambahan", price: 400000 }
+                ]
+            },
+            birthday: {
+                name: "Birthday Documentation Professional",
+                tiers: [
+                    { name: "Birthday Basic", price: 750000 },
+                    { name: "Birthday Premium", price: 1250000 },
+                    { name: "Birthday Gold", price: 1750000 },
+                    { name: "Birthday Luxury", price: 2500000 }
+                ],
+                addons: [
+                    { name: "Cetak Frame Tambahan", price: 150000 },
+                    { name: "Extra Reels / TikTok Edit", price: 200000 }
+                ]
+            },
+            graduation: {
+                name: "Graduation Photoshoot Moment",
+                tiers: [
+                    { name: "Graduation Basic", price: 350000 },
+                    { name: "Graduation Pro", price: 550000 },
+                    { name: "Graduation Premium", price: 850000 }
+                ],
+                addons: [
+                    { name: "Add-on Drone Campus", price: 250000 },
+                    { name: "Extra Cinematic Reels", price: 200000 },
+                    { name: "Extra Photo Retouch (per foto)", price: 15000 }
+                ]
+            },
+            design: {
+                name: "Desain Banner, Kalender & Sertifikat",
+                tiers: [
+                    { name: "Desain Sertifikat (per slide)", price: 50000 },
+                    { name: "Desain Banner Umrah (per slide)", price: 75000 },
+                    { name: "Desain Kalender Umrah (per slide)", price: 100000 }
+                ],
+                addons: [
+                    { name: "Layouting Data Jamaah Lengkap", price: 300000 },
+                    { name: "File Master Editable (PSD/AI)", price: 150000 }
+                ]
+            }
+        };
+
+        function updateCalcTiers() {
+            const catKey = document.getElementById('calc-category').value;
+            const category = pricingData[catKey];
+            
+            // Populate Tiers
+            const tierSelect = document.getElementById('calc-tier');
+            tierSelect.innerHTML = '';
+            category.tiers.forEach((tier, index) => {
+                const opt = document.createElement('option');
+                opt.value = index;
+                opt.textContent = `${tier.name} — Rp ${tier.price.toLocaleString('id-ID')}`;
+                tierSelect.appendChild(opt);
+            });
+
+            // Populate Addons
+            const addonsContainer = document.getElementById('calc-addons');
+            addonsContainer.innerHTML = '';
+            category.addons.forEach((addon, index) => {
+                const div = document.createElement('label');
+                div.className = "flex items-center gap-3 bg-white/70 backdrop-blur-md border border-slate-200 p-3.5 rounded-xl cursor-pointer hover:border-blue-600 transition text-sm text-slate-700 shadow-sm";
+                div.innerHTML = `
+                    <input type="checkbox" class="calc-addon-chk w-4 h-4 rounded text-blue-600 focus:ring-blue-500 bg-white border-slate-300" value="${addon.price}" data-name="${addon.name}" onchange="calculateTotal()">
+                    <span class="flex-1 font-medium">${addon.name}</span>
+                    <span class="text-xs font-bold text-blue-600">+Rp ${addon.price.toLocaleString('id-ID')}</span>
+                `;
+                addonsContainer.appendChild(div);
+            });
+
+            calculateTotal();
+        }
+
+        function calculateTotal() {
+            const catKey = document.getElementById('calc-category').value;
+            const category = pricingData[catKey];
+            const tierIndex = document.getElementById('calc-tier').value;
+            const selectedTier = category.tiers[tierIndex] || category.tiers[0];
+
+            let total = selectedTier.price;
+            document.getElementById('summary-service-name').textContent = selectedTier.name;
+            document.getElementById('summary-service-price').textContent = `Rp ${selectedTier.price.toLocaleString('id-ID')}`;
+
+            // Addons calculation
+            const chkAddons = document.querySelectorAll('.calc-addon-chk:checked');
+            const addonsListEl = document.getElementById('summary-addons-list');
+            addonsListEl.innerHTML = '';
+
+            if(chkAddons.length > 0) {
+                chkAddons.forEach(chk => {
+                    const price = parseInt(chk.value);
+                    const name = chk.getAttribute('data-name');
+                    total += price;
+
+                    const p = document.createElement('div');
+                    p.className = "flex justify-between";
+                    p.innerHTML = `<span>+ ${name}</span><span class="font-bold text-slate-900">Rp ${price.toLocaleString('id-ID')}</span>`;
+                    addonsListEl.appendChild(p);
+                });
+            } else {
+                addonsListEl.innerHTML = '<span class="text-slate-400 italic">Tidak ada add-on dipilih</span>';
+            }
+
+            document.getElementById('summary-total').textContent = `Rp ${total.toLocaleString('id-ID')}`;
+        }
+
+        function bookFromCalculator() {
+            const catKey = document.getElementById('calc-category').value;
+            const category = pricingData[catKey];
+            const tierIndex = document.getElementById('calc-tier').value;
+            const selectedTier = category.tiers[tierIndex];
+
+            let total = selectedTier.price;
+            let addonsText = [];
+            const chkAddons = document.querySelectorAll('.calc-addon-chk:checked');
+            chkAddons.forEach(chk => {
+                total += parseInt(chk.value);
+                addonsText.push(chk.getAttribute('data-name'));
+            });
+
+            const serviceDesc = `${selectedTier.name} ${addonsText.length > 0 ? '(Add-ons: ' + addonsText.join(', ') + ')' : ''}`;
+            const totalText = `Rp ${total.toLocaleString('id-ID')}`;
+
+            openModal(serviceDesc, totalText);
+        }
+
+        // Initialize calculator on load
+        window.addEventListener('DOMContentLoaded', () => {
+            updateCalcTiers();
+        });
+
+        function filterCategory(category) {
+            const buttons = document.querySelectorAll('.cat-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-blue-600', 'text-white', 'shadow-md', 'shadow-blue-600/30');
+                btn.classList.add('bg-white/80', 'backdrop-blur-md', 'text-slate-700', 'border', 'border-slate-200');
+            });
+
+            const activeBtn = document.getElementById(`btn-${category}`);
+            if(activeBtn) {
+                activeBtn.classList.remove('bg-white/80', 'backdrop-blur-md', 'text-slate-700', 'border', 'border-slate-200');
+                activeBtn.classList.add('bg-blue-600', 'text-white', 'shadow-md', 'shadow-blue-600/30');
+            }
+
+            const cards = document.querySelectorAll('.card-item');
+            cards.forEach(card => {
+                if(category === 'all' || card.getAttribute('data-category') === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+
+        let selectedPackage = '';
+        function openModal(packageName, price) {
+            selectedPackage = `${packageName} (${price})`;
+            document.getElementById('modal-title').innerText = `Pesan: ${packageName}`;
+            document.getElementById('modal-price').innerText = `Total Estimasi: ${price}`;
+            document.getElementById('order-modal').classList.remove('hidden');
+        }
+
+        function closeModal() {
+            document.getElementById('order-modal').classList.add('hidden');
+        }
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const name = document.getElementById('client-name').value;
+            const note = document.getElementById('client-note').value;
+            
+            const message = `Halo Admin Mixflow Creative, saya ${name} ingin memesan layanan *${selectedPackage}*. Catatan/Jadwal: ${note}. Mohon informasinya lebih lanjut. Terima kasih!`;
+            const whatsappUrl = `https://wa.me/6282220167751?text=${encodeURIComponent(message)}`;
+            
+            window.open(whatsappUrl, '_blank');
+            closeModal();
+        }
+    </script>
+</body>
+</html>
